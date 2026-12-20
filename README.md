@@ -129,7 +129,7 @@ aggiornata quando cambia la struttura dei dati. Ogni versione ha un tag.
 ## Licenza
 
 - I dati (`tabelle/`) e il regolamento demo (`documenti/`):
-  [Creative Commons Attribuzione 4.0](LICENSE-DATI). Puoi usarli, anche per
+  [Creative Commons Attribuzione 4.0](LICENSE). Puoi usarli, anche per
   scopi commerciali, citando "5-5-5 demo data" e il link a questa repo.
 - Il generatore (`genera_dati.py`): [MIT](LICENSE-CODICE).
 
