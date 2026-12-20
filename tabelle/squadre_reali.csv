@@ -1,0 +1,25 @@
+id,uuid,nome,nome_breve,citta,nome_stadio,capienza_stadio,anno_fondazione,created_at,updated_at
+1,sqr-demo-01,Calcio Demo,DEM,Cittafinta,Stadio dell'Esempio,42272,1930,2023-07-01 09:00:00,2023-07-01 09:00:00
+2,sqr-demo-02,US Campione,CAM,Provaville,Arena Fittizia,46036,1948,2023-07-01 09:00:00,2023-07-01 09:00:00
+3,sqr-demo-03,Atletico Prova,APR,Testopoli,Campo Modello,22376,1961,2023-07-01 09:00:00,2023-07-01 09:00:00
+4,sqr-demo-04,Reale Fittizio,RFI,Esempiana,Stadio Placeholder,53981,1925,2023-07-01 09:00:00,2023-07-01 09:00:00
+5,sqr-demo-05,Virtus Segnaposto,VSE,Fittizia Marina,Arena Dimostrativa,23633,1906,2023-07-01 09:00:00,2023-07-01 09:00:00
+6,sqr-demo-06,Dimostrativa,DIM,Dimostropoli,Stadio Segnaposto,25075,1909,2023-07-01 09:00:00,2023-07-01 09:00:00
+7,sqr-demo-07,Sporting Esempio,SPE,Campionese,Campo Prova,32197,1963,2023-07-01 09:00:00,2023-07-01 09:00:00
+8,sqr-demo-08,Prova City,PCI,Segnaposto Alta,Arena Campione,16489,1920,2023-07-01 09:00:00,2023-07-01 09:00:00
+9,sqr-demo-09,Audace Fittizia,AUD,Modellandia,Stadio Simulato,55673,1944,2023-07-01 09:00:00,2023-07-01 09:00:00
+10,sqr-demo-10,Nuova Modellandia,NMO,Simulate Terme,Campo Demo,19111,1915,2023-07-01 09:00:00,2023-07-01 09:00:00
+11,sqr-demo-11,Olimpia Mockup,OLM,Mockup Lido,Stadio delle Bozze,56148,1973,2023-07-01 09:00:00,2023-07-01 09:00:00
+12,sqr-demo-12,Pro Abbozzo,ABB,Abbozzo Scalo,Comunale Abbozzo,41792,1908,2023-07-01 09:00:00,2023-07-01 09:00:00
+13,sqr-demo-13,Libertas Campione,LIB,Borgo Campione,Stadio dei Prototipi,13086,1959,2023-07-01 09:00:00,2023-07-01 09:00:00
+14,sqr-demo-14,Fortitudo Fittile,FOR,Fittile Ponte,Arena del Collaudo,26748,1953,2023-07-01 09:00:00,2023-07-01 09:00:00
+15,sqr-demo-15,Real Collaudo,RCO,Collaudo,Stadio Beta,12016,1955,2023-07-01 09:00:00,2023-07-01 09:00:00
+16,sqr-demo-16,Juniores Esemplare,JES,Esemplare,Campo dei Test,30956,1911,2023-07-01 09:00:00,2023-07-01 09:00:00
+17,sqr-demo-17,Robur Prototipo,ROB,Prototipo Mare,Stadio Sperimentale,27419,1939,2023-07-01 09:00:00,2023-07-01 09:00:00
+18,sqr-demo-18,Polisportiva Bozza,BOZ,Bozza Vecchia,Arena Bozzetto,44812,1948,2023-07-01 09:00:00,2023-07-01 09:00:00
+19,sqr-demo-19,Aurora Simulata,AUR,Simulata,Stadio dell'Aurora,30098,1906,2023-07-01 09:00:00,2023-07-01 09:00:00
+20,sqr-demo-20,Pro Verifica,VER,Verifica Bassa,Comunale Verifica,11968,1903,2023-07-01 09:00:00,2023-07-01 09:00:00
+21,sqr-demo-21,Stella Campionaria,STE,Campionaria,Stadio Stellare,57400,1950,2023-07-01 09:00:00,2023-07-01 09:00:00
+22,sqr-demo-22,Ardita Ipotesi,IPO,Ipotesi Terme,Campo Ipotesi,34805,1956,2023-07-01 09:00:00,2023-07-01 09:00:00
+23,sqr-demo-23,Vis Modello,VIS,Modello Alto,Arena del Modello,35409,1938,2023-07-01 09:00:00,2023-07-01 09:00:00
+24,sqr-demo-24,Unione Fac-simile,FAC,Facsimile,Stadio Fac-simile,31005,1922,2023-07-01 09:00:00,2023-07-01 09:00:00

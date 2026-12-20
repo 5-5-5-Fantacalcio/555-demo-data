@@ -1,0 +1,70 @@
+id,statistica,ambito,etichetta,sezioni
+1,possession-perc,squadra,Possesso Palla (%),"general,passes"
+2,shots,squadra,Tiri,"general,attack"
+3,shots-on-goal,squadra,Tiri in porta,"general,attack"
+4,blocked-shots,squadra,Tiri respinti,
+5,expected-goals,squadra,xG,"general,attack"
+6,big-chances,squadra,Grandi occasioni,general
+7,corners,squadra,Calci d'angolo,general
+8,fouls,squadra,Falli commessi,"general,defense"
+9,offsides,squadra,Fuorigioco,
+10,saves,squadra,Parate,"general,defense"
+11,totalPass,squadra,Passaggi tentati,passes
+12,accuratePass,squadra,Passaggi riusciti,
+13,passing-accuracy-perc,squadra,Precisione passaggi (%),"general,passes"
+14,key-passes,squadra,Occasioni create,passes
+15,crosses,squadra,Cross tentati,passes
+16,crosses-successful,squadra,Cross riusciti,passes
+17,totalLongBalls,squadra,Lanci lunghi,
+18,accurateLongBalls,squadra,Lanci lunghi riusciti,
+19,tackles-total,squadra,Contrasti totali,defense
+20,tackles-successful,squadra,Contrasti riusciti,defense
+21,ballRecovery,squadra,Recuperi,
+22,possLostAll,squadra,Palle perse,defense
+23,wonContest,squadra,Dribbling riusciti,attack
+24,touchesInOppBox,squadra,Tocchi in area avversaria,
+25,distance-covered,squadra,Distanza percorsa,general
+26,effectiveTime,squadra,Tempo effettivo (minuti),
+27,team_attack_absolute_dangerousity__avg_minute,squadra,Pericolosità,attack
+28,team_attack_absolute_center_of_gravity__avg_minute,squadra,Baricentro (m),defense
+29,possesso_0-15,squadra,Possesso 0-15' (%),passes
+30,possesso_16-30,squadra,Possesso 16-30' (%),passes
+31,possesso_31-45,squadra,Possesso 31-45' (%),passes
+32,possesso_46-60,squadra,Possesso 46-60' (%),passes
+33,possesso_61-75,squadra,Possesso 61-75' (%),passes
+34,possesso_76-90,squadra,Possesso 76-90' (%),passes
+35,possesso_1t,squadra,Possesso primo tempo (%),passes
+36,possesso_2t,squadra,Possesso secondo tempo (%),passes
+37,area_sinistra_perc,squadra,Azioni sulla fascia sinistra (%),attack
+38,area_centro_perc,squadra,Azioni al centro (%),attack
+39,area_destra_perc,squadra,Azioni sulla fascia destra (%),attack
+40,minsPlayed,giocatore,Minuti giocati,
+41,shots,giocatore,Tiri,player
+42,shots-on-goal,giocatore,Tiri in porta,player
+43,expected-goals,giocatore,xG,
+44,goals,giocatore,Gol fatti,
+45,goalAssist,giocatore,Assist,
+46,totalAttAssist,giocatore,Passaggi chiave,
+47,touches,giocatore,Palle giocate,
+48,totalPass,giocatore,Passaggi tentati,
+49,accuratePass,giocatore,Passaggi riusciti,
+50,passing-accuracy-perc,giocatore,Precisione passaggi (%),player
+51,totalCross,giocatore,Cross tentati,
+52,accurateCross,giocatore,Cross riusciti,
+53,totalLongBalls,giocatore,Lanci lunghi,
+54,accurateLongBalls,giocatore,Lanci lunghi riusciti,
+55,wonContest,giocatore,Dribbling riusciti,
+56,totalTackle,giocatore,Contrasti,
+57,wonTackle,giocatore,Contrasti vinti,
+58,aerialWon,giocatore,Duelli aerei vinti,
+59,totalClearance,giocatore,Respinte,
+60,possLostAll,giocatore,Palle perse,
+61,ballRecovery,giocatore,Recuperi,player
+62,touchesInOppBox,giocatore,Tocchi in area avversaria,
+63,fouls,giocatore,Falli commessi,
+64,wasFouled,giocatore,Falli subiti,
+65,saves,giocatore,Parate,
+66,yellowCard,giocatore,Ammonizioni,
+67,distance-covered,giocatore,Distanza percorsa,player
+68,maximum-speed,giocatore,Velocità massima (km/h),
+69,sprints,giocatore,Sprint,player

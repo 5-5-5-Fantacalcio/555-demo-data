@@ -1,0 +1,31 @@
+id,id_esterno,nome,sezione,created_at,updated_at
+1,serie-a::Football_Referee::145f656c76cc1d7aed52c2b21bbbb90b,Marco Zenzerovic,Borgo Campione,2025-08-24 03:15:00,2025-08-24 03:15:00
+2,serie-a::Football_Referee::2ef999ddce4e7421e78375dba02f66dc,Filippo Ambrsson,Verifica Bassa,2025-08-24 03:15:00,2025-08-24 03:15:00
+3,serie-a::Football_Referee::afd08d0d49f2c59646d498682dd7f27f,Antonio Grigovic,Simulate Terme,2025-08-24 03:15:00,2025-08-24 03:15:00
+4,serie-a::Football_Referee::c05523d2f316f6134134609f111f9c4a,Emil Zenzeraro,Fittile Ponte,2025-08-24 03:15:00,2025-08-24 03:15:00
+5,serie-a::Football_Referee::bbec008828110a603a7e49f58185fa67,Rafael Bronzsson,Segnaposto Alta,2025-08-24 03:15:00,2025-08-24 03:15:00
+6,serie-a::Football_Referee::29fcc9e361a41118742ff72e65e46f2c,Nikola Lamponsson,Facsimile,2025-08-24 03:15:00,2025-08-24 03:15:00
+7,serie-a::Football_Referee::d7b207fa9d1fecca50af9c9dc9c583dc,Simone Nichelato,Provaville,2025-08-24 03:15:00,2025-08-24 03:15:00
+8,serie-a::Football_Referee::8670091e42176f8c79d03cff5342af16,Simone Opalinho,Borgo Campione,2025-08-24 03:15:00,2025-08-24 03:15:00
+9,serie-a::Football_Referee::2d644f8fc264979616f4ff3391692110,Matteo Mandorloni,Testopoli,2025-08-24 03:15:00,2025-08-24 03:15:00
+10,serie-a::Football_Referee::8f8b9dc79cbc5ab2a5bb3ec5cd91758e,Lukas Nichelou,Fittile Ponte,2025-08-24 03:15:00,2025-08-24 03:15:00
+11,serie-a::Football_Referee::37b4de273ad6b8557dad408d1178a330,Luca Argentale,Simulata,2025-08-24 03:15:00,2025-08-24 03:15:00
+12,serie-a::Football_Referee::a9f9e5f781ca289fc1f492baa156dd30,Davide Carminini,Simulata,2025-08-24 03:15:00,2025-08-24 03:15:00
+13,serie-a::Football_Referee::213647409c2ac31d1efa58f3a07f0013,Stefano Mirtillini,Fittizia Marina,2025-08-24 03:15:00,2025-08-24 03:15:00
+14,serie-a::Football_Referee::55c27181a0d1df29015b93a60742cfcc,Kofi Lavandou,Simulate Terme,2025-08-24 03:15:00,2025-08-24 03:15:00
+15,serie-a::Football_Referee::7b7c7653d25f4e1c6248ee598060476b,Tommaso Perlez,Collaudo,2025-08-24 03:15:00,2025-08-24 03:15:00
+16,serie-a::Football_Referee::44d9d2df7a3e39e5e6bc430d2f812581,Giorgio Gelsomini,Esemplare,2025-08-24 03:15:00,2025-08-24 03:15:00
+17,serie-a::Football_Referee::f8791cae4285b5f3c8d71c97b3415289,Kofi Cannellic,Bozza Vecchia,2025-08-24 03:15:00,2025-08-24 03:15:00
+18,serie-a::Football_Referee::bf3854585c87de1636c3fb4a270bc040,Jonas Cannellesi,Esempiana,2025-08-24 03:15:00,2025-08-24 03:15:00
+19,serie-a::Football_Referee::7f087a4b4fee38f2173e6feec8c101fd,Nicola Doraro,Collaudo,2025-08-24 03:15:00,2025-08-24 03:15:00
+20,serie-a::Football_Referee::fca5222a22a0d4ebf8d25c6cbd9a8941,Matteo Basaltens,Fittile Ponte,2025-08-24 03:15:00,2025-08-24 03:15:00
+21,serie-a::Football_Referee::3de0a2e25b215d8ef2813aa4454acc67,Oscar Cedrou,Fittile Ponte,2025-08-24 03:15:00,2025-08-24 03:15:00
+22,serie-a::Football_Referee::de01891f85689954a7462fb5d7f8e6e4,Marco Pomicato,Collaudo,2025-08-24 03:15:00,2025-08-24 03:15:00
+23,serie-a::Football_Referee::d5937885d0e86509a746712d23843962,Riccardo Turchesucci,Borgo Campione,2025-08-24 03:15:00,2025-08-24 03:15:00
+24,serie-a::Football_Referee::41f943f4348dd0ea4dab43fd9735eef1,Alessandro Mandorlato,Verifica Bassa,2025-08-24 03:15:00,2025-08-24 03:15:00
+25,serie-a::Football_Referee::4ae820b2af61bb70413ec85063ab9e9c,Emil Opalato,Esempiana,2025-08-24 03:15:00,2025-08-24 03:15:00
+26,serie-a::Football_Referee::6974aadc4091bab539bcd2331a43196f,Davide Verdski,Provaville,2025-08-24 03:15:00,2025-08-24 03:15:00
+27,serie-a::Football_Referee::033a9e0c23a2afc2bf0ff3c9c2e001d5,Filippo Cannellic,Campionese,2025-08-24 03:15:00,2025-08-24 03:15:00
+28,serie-a::Football_Referee::45764b77df4f2e109216acdc4f6eb0ce,Federico Ortenselli,Campionaria,2025-08-24 03:15:00,2025-08-24 03:15:00
+29,serie-a::Football_Referee::6acefbc1f663f1048bf972cd157bbebd,Matteo Grigato,Borgo Campione,2025-08-24 03:15:00,2025-08-24 03:15:00
+30,serie-a::Football_Referee::a6defe4a501195e690263ac387df5a03,Fabio Porporoni,Verifica Bassa,2025-08-24 03:15:00,2025-08-24 03:15:00

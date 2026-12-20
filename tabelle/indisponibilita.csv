@@ -1,0 +1,90 @@
+id,giocatore_id,squadra_reale_id,stagione_id,tipo,descrizione,data_aggiornamento,created_at,updated_at
+1,15,1,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+2,17,1,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+3,18,1,4,infortunio,"Infortunio alla coscia, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+4,24,1,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+5,914,1,4,infortunio,"Lussazione della spalla, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+6,854,3,4,infortunio,"Lesione all'adduttore, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+7,97,4,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+8,99,4,4,infortunio,"Lussazione della spalla, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+9,107,4,4,infortunio,"Influenza, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+10,116,4,4,infortunio,"Lesione all'adduttore, tornerà a disposizione tra 3 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+11,519,4,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+12,829,4,4,infortunio,"Lussazione della spalla, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+13,165,4,4,infortunio,"Infortunio alla coscia, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+14,121,5,4,infortunio,"Infortunio al polpaccio, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+15,122,5,4,infortunio,"Affaticamento muscolare, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+16,127,5,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+17,321,5,4,infortunio,Infortunio al polpaccio: rientro previsto tra circa 14 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+18,637,5,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+19,541,5,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+20,166,6,4,infortunio,"Frattura del perone, terapie in corso: out per altre 10 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+21,667,6,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+22,669,6,4,infortunio,"Infortunio alla coscia, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+23,197,7,4,infortunio,"Distorsione alla caviglia, tornerà a disposizione tra 3 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+24,741,7,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+25,215,8,4,infortunio,"Lesione all'adduttore, terapie in corso: out per altre 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+26,218,8,4,infortunio,"Problema muscolare, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+27,869,8,4,infortunio,"Infortunio al bicipite femorale, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+28,275,10,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+29,282,10,4,infortunio,"Frattura del perone, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+30,284,10,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+31,294,10,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+32,295,10,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+33,31,11,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+34,307,11,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+35,320,11,4,infortunio,"Contusione, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+36,496,11,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+37,512,11,4,infortunio,Problema fisico: rientro previsto tra circa 9 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+38,368,13,4,infortunio,"Infortunio alla coscia, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+39,376,13,4,infortunio,"Infortunio al ginocchio, tornerà a disposizione tra 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+40,377,13,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+41,378,13,4,infortunio,"Problema alla schiena, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+42,690,13,4,infortunio,"Infortunio al bicipite femorale, terapie in corso: out per altre 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+43,756,13,4,infortunio,Lesione all'adduttore: rientro previsto tra circa 1 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+44,757,13,4,infortunio,"Lussazione della spalla, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+45,408,14,4,infortunio,"Distorsione alla caviglia, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+46,811,14,4,infortunio,"Affaticamento muscolare, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+47,879,14,4,infortunio,Lesione all'adduttore: rientro previsto tra circa 8 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+48,128,15,4,infortunio,"Infortunio al piede, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+49,447,15,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+50,664,15,4,infortunio,"Problema muscolare, tornerà a disposizione tra 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+51,454,16,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+52,497,17,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+53,501,17,4,infortunio,"Contusione, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+54,510,17,4,infortunio,Contusione: rientro previsto tra circa 1 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+55,559,17,4,infortunio,"Contusione, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+56,888,17,4,infortunio,"Problema muscolare, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+57,863,17,4,infortunio,"Infortunio al piede, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+58,94,18,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+59,336,18,4,infortunio,Infortunio al ginocchio: rientro previsto tra circa 19 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+60,517,18,4,infortunio,"Contusione, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+61,536,18,4,infortunio,"Infortunio al bicipite femorale, tornerà a disposizione tra 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+62,556,19,4,infortunio,Infortunio al bicipite femorale: rientro previsto tra circa 10 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+63,560,19,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+64,561,19,4,infortunio,"Problema muscolare, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+65,721,19,4,infortunio,"Problema muscolare, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+66,896,19,4,infortunio,Problema muscolare: rientro previsto tra circa 1 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+67,304,20,4,infortunio,"Distorsione alla caviglia, terapie in corso: out per altre 3 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+68,574,20,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+69,594,20,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+70,680,20,4,infortunio,"Lesione all'adduttore, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+71,601,21,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+72,603,21,4,infortunio,"Problema alla schiena, terapie in corso: out per altre 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+73,616,21,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+74,742,21,4,infortunio,"Problema fisico, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+75,822,21,4,infortunio,"Infortunio al polpaccio, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+76,826,21,4,infortunio,"Infortunio al ginocchio, da valutare giorno per giorno",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+77,746,21,4,infortunio,"Infortunio alla coscia, lavora a parte e si rivede tra una decina di giorni",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+78,316,21,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+79,56,22,4,infortunio,"Infortunio al polpaccio, tornerà a disposizione tra 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+80,59,22,4,infortunio,"Distorsione alla caviglia, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+81,645,22,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+82,648,22,4,infortunio,Infortunio al ginocchio: rientro previsto tra circa 60 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+83,902,22,4,infortunio,"Infortunio alla coscia, terapie in corso: out per altre 2 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+84,250,24,4,infortunio,Infortunio al bicipite femorale: rientro previsto tra circa 15 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+85,596,24,4,infortunio,Problema muscolare: rientro previsto tra circa 3 giorni,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+86,691,24,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+87,698,24,4,diffida,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+88,920,24,4,infortunio,"Affaticamento muscolare, terapie in corso: out per altre 1 settimane",2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00
+89,198,24,4,squalifica,,2026-12-07,2026-12-07 12:00:00,2026-12-07 12:00:00

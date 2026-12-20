@@ -1,0 +1,372 @@
+id,giocatore_id,data,stagione_label,da_squadra,a_squadra,da_squadra_id,a_squadra_id,costo,valore_mercato,fonte,created_at
+1,1,2025-08-09,25/26,Calcio Demo,Aurora Simulata,1,19,svincolato,17800000,transfermarkt,2026-12-07 01:00:00
+2,4,2024-08-10,24/25,Calcio Demo,Real Collaudo,1,15,"7,6 mln €",10300000,transfermarkt,2026-12-07 01:00:00
+3,8,2025-01-20,24/25,Calcio Demo,Libertas Campione,1,13,prestito,6600000,transfermarkt,2026-12-07 01:00:00
+4,8,2026-08-12,26/27,Libertas Campione,Nuova Modellandia,13,10,"4,4 mln €",6600000,transfermarkt,2026-12-07 01:00:00
+5,9,2024-08-16,24/25,Calcio Demo,Pro Verifica,1,20,"9,2 mln €",7700000,transfermarkt,2026-12-07 01:00:00
+6,17,2024-08-24,24/25,Calcio Demo,Nuova Modellandia,1,10,prestito,13900000,transfermarkt,2026-12-07 01:00:00
+7,17,2025-08-06,25/26,Nuova Modellandia,Calcio Demo,10,1,fine prestito,13900000,transfermarkt,2026-12-07 01:00:00
+8,20,2026-08-20,26/27,Calcio Demo,Sporting Esempio,1,7,"2,4 mln €",2500000,transfermarkt,2026-12-07 01:00:00
+9,22,2024-08-26,24/25,Calcio Demo,Reale Fittizio,1,4,"1,3 mln €",1200000,transfermarkt,2026-12-07 01:00:00
+10,22,2025-08-07,25/26,Reale Fittizio,Real Collaudo,4,15,"0,9 mln €",1200000,transfermarkt,2026-12-07 01:00:00
+11,25,2024-08-09,24/25,Calcio Demo,Atletico Prova,1,3,"3,9 mln €",3900000,transfermarkt,2026-12-07 01:00:00
+12,27,2027-01-20,26/27,Calcio Demo,Virtus Segnaposto,1,5,prestito,6800000,transfermarkt,2026-12-07 01:00:00
+13,28,2024-01-20,23/24,Calcio Demo,Olimpia Mockup,1,11,"1,9 mln €",3000000,transfermarkt,2026-12-07 01:00:00
+14,28,2025-01-20,24/25,Olimpia Mockup,Audace Fittizia,11,9,"3,1 mln €",3000000,transfermarkt,2026-12-07 01:00:00
+15,28,2025-08-24,25/26,Audace Fittizia,Fortitudo Fittile,9,14,"2,4 mln €",3000000,transfermarkt,2026-12-07 01:00:00
+16,31,2025-08-25,25/26,US Campione,Olimpia Mockup,2,11,"6,2 mln €",6700000,transfermarkt,2026-12-07 01:00:00
+17,32,2026-08-24,26/27,US Campione,Juniores Esemplare,2,16,svincolato,6100000,transfermarkt,2026-12-07 01:00:00
+18,35,2024-01-20,23/24,US Campione,Fortitudo Fittile,2,14,prestito,4400000,transfermarkt,2026-12-07 01:00:00
+19,36,2026-08-28,26/27,US Campione,Pro Verifica,2,20,"5,3 mln €",6300000,transfermarkt,2026-12-07 01:00:00
+20,37,2024-08-20,24/25,US Campione,Libertas Campione,2,13,"4,5 mln €",5900000,transfermarkt,2026-12-07 01:00:00
+21,37,2026-01-20,25/26,Libertas Campione,Fortitudo Fittile,13,14,prestito,5900000,transfermarkt,2026-12-07 01:00:00
+22,38,2024-08-05,24/25,US Campione,Atletico Prova,2,3,"1,4 mln €",1300000,transfermarkt,2026-12-07 01:00:00
+23,38,2025-08-22,25/26,Atletico Prova,Real Collaudo,3,15,"0,8 mln €",1300000,transfermarkt,2026-12-07 01:00:00
+24,40,2025-08-08,25/26,US Campione,Aurora Simulata,2,19,"1,3 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+25,41,2026-08-09,26/27,US Campione,Ardita Ipotesi,2,22,"1,7 mln €",1700000,transfermarkt,2026-12-07 01:00:00
+26,42,2026-08-22,26/27,US Campione,Prova City,2,8,"1,0 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+27,44,2026-08-05,26/27,US Campione,Stella Campionaria,2,21,"8,9 mln €",13000000,transfermarkt,2026-12-07 01:00:00
+28,47,2025-08-27,25/26,US Campione,Robur Prototipo,2,17,"24,2 mln €",29000000,transfermarkt,2026-12-07 01:00:00
+29,51,2026-08-27,26/27,US Campione,Ardita Ipotesi,2,22,"9,6 mln €",11800000,transfermarkt,2026-12-07 01:00:00
+30,54,2026-08-04,26/27,US Campione,Sporting Esempio,2,7,"6,8 mln €",7300000,transfermarkt,2026-12-07 01:00:00
+31,55,2025-08-15,25/26,US Campione,Prova City,2,8,"22,9 mln €",20800000,transfermarkt,2026-12-07 01:00:00
+32,56,2024-01-20,23/24,US Campione,Ardita Ipotesi,2,22,prestito,7700000,transfermarkt,2026-12-07 01:00:00
+33,58,2026-08-08,26/27,US Campione,Virtus Segnaposto,2,5,"3,0 mln €",4800000,transfermarkt,2026-12-07 01:00:00
+34,59,2024-01-20,23/24,US Campione,Ardita Ipotesi,2,22,"2,1 mln €",2000000,transfermarkt,2026-12-07 01:00:00
+35,64,2024-08-13,24/25,Atletico Prova,Unione Fac-simile,3,24,"10,0 mln €",9200000,transfermarkt,2026-12-07 01:00:00
+36,68,2024-08-24,24/25,Atletico Prova,Virtus Segnaposto,3,5,"2,0 mln €",2000000,transfermarkt,2026-12-07 01:00:00
+37,68,2026-01-20,25/26,Virtus Segnaposto,Vis Modello,5,23,"2,3 mln €",2000000,transfermarkt,2026-12-07 01:00:00
+38,72,2024-08-20,24/25,Atletico Prova,Olimpia Mockup,3,11,prestito,3800000,transfermarkt,2026-12-07 01:00:00
+39,72,2025-08-21,25/26,Olimpia Mockup,Atletico Prova,11,3,fine prestito,3800000,transfermarkt,2026-12-07 01:00:00
+40,73,2024-08-03,24/25,Atletico Prova,US Campione,3,2,"1,0 mln €",1000000,transfermarkt,2026-12-07 01:00:00
+41,73,2025-08-02,25/26,US Campione,Prova City,2,8,"1,0 mln €",1000000,transfermarkt,2026-12-07 01:00:00
+42,73,2026-08-26,26/27,Prova City,Unione Fac-simile,8,24,"1,2 mln €",1000000,transfermarkt,2026-12-07 01:00:00
+43,79,2025-01-20,24/25,Atletico Prova,US Campione,3,2,prestito,8200000,transfermarkt,2026-12-07 01:00:00
+44,79,2025-08-05,25/26,US Campione,Atletico Prova,2,3,fine prestito,8200000,transfermarkt,2026-12-07 01:00:00
+45,82,2025-08-05,25/26,Atletico Prova,Robur Prototipo,3,17,"0,9 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+46,82,2027-01-20,26/27,Robur Prototipo,Atletico Prova,17,3,prestito,1100000,transfermarkt,2026-12-07 01:00:00
+47,84,2024-08-12,24/25,Atletico Prova,Calcio Demo,3,1,"10,1 mln €",13100000,transfermarkt,2026-12-07 01:00:00
+48,84,2027-01-20,26/27,Calcio Demo,Prova City,1,8,prestito,13100000,transfermarkt,2026-12-07 01:00:00
+49,86,2025-08-20,25/26,Atletico Prova,Unione Fac-simile,3,24,"9,1 mln €",11300000,transfermarkt,2026-12-07 01:00:00
+50,87,2027-01-20,26/27,Atletico Prova,Sporting Esempio,3,7,prestito,6700000,transfermarkt,2026-12-07 01:00:00
+51,88,2025-08-13,25/26,Atletico Prova,Juniores Esemplare,3,16,prestito,6400000,transfermarkt,2026-12-07 01:00:00
+52,88,2026-08-26,26/27,Juniores Esemplare,Atletico Prova,16,3,fine prestito,6400000,transfermarkt,2026-12-07 01:00:00
+53,89,2026-08-05,26/27,Atletico Prova,Virtus Segnaposto,3,5,svincolato,3700000,transfermarkt,2026-12-07 01:00:00
+54,90,2026-08-12,26/27,Atletico Prova,Robur Prototipo,3,17,"4,1 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+55,91,2024-01-20,23/24,Reale Fittizio,Olimpia Mockup,4,11,prestito,7300000,transfermarkt,2026-12-07 01:00:00
+56,91,2025-08-15,25/26,Olimpia Mockup,US Campione,11,2,prestito,7300000,transfermarkt,2026-12-07 01:00:00
+57,93,2025-08-16,25/26,Reale Fittizio,Fortitudo Fittile,4,14,"1,3 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+58,93,2026-08-07,26/27,Fortitudo Fittile,Sporting Esempio,14,7,"1,8 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+59,94,2025-08-25,25/26,Reale Fittizio,Polisportiva Bozza,4,18,"7,5 mln €",6800000,transfermarkt,2026-12-07 01:00:00
+60,95,2024-08-10,24/25,Reale Fittizio,Polisportiva Bozza,4,18,"8,4 mln €",8400000,transfermarkt,2026-12-07 01:00:00
+61,97,2024-08-01,24/25,Reale Fittizio,Robur Prototipo,4,17,prestito,9200000,transfermarkt,2026-12-07 01:00:00
+62,97,2025-08-19,25/26,Robur Prototipo,Reale Fittizio,17,4,fine prestito,9200000,transfermarkt,2026-12-07 01:00:00
+63,98,2025-01-20,24/25,Reale Fittizio,Real Collaudo,4,15,"1,6 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+64,98,2026-08-22,26/27,Real Collaudo,Fortitudo Fittile,15,14,"1,3 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+65,100,2025-01-20,24/25,Reale Fittizio,Virtus Segnaposto,4,5,prestito,900000,transfermarkt,2026-12-07 01:00:00
+66,101,2024-08-11,24/25,Reale Fittizio,Dimostrativa,4,6,prestito,1400000,transfermarkt,2026-12-07 01:00:00
+67,101,2025-08-03,25/26,Dimostrativa,Reale Fittizio,6,4,fine prestito,1400000,transfermarkt,2026-12-07 01:00:00
+68,101,2026-08-11,26/27,Reale Fittizio,Polisportiva Bozza,4,18,"1,1 mln €",1400000,transfermarkt,2026-12-07 01:00:00
+69,103,2025-08-08,25/26,Reale Fittizio,Pro Abbozzo,4,12,"3,7 mln €",5000000,transfermarkt,2026-12-07 01:00:00
+70,104,2024-08-18,24/25,Reale Fittizio,Calcio Demo,4,1,"7,1 mln €",9600000,transfermarkt,2026-12-07 01:00:00
+71,106,2024-08-16,24/25,Reale Fittizio,Dimostrativa,4,6,svincolato,15500000,transfermarkt,2026-12-07 01:00:00
+72,115,2026-08-07,26/27,Reale Fittizio,Real Collaudo,4,15,prestito,38500000,transfermarkt,2026-12-07 01:00:00
+73,118,2024-08-16,24/25,Reale Fittizio,Ardita Ipotesi,4,22,"6,1 mln €",6000000,transfermarkt,2026-12-07 01:00:00
+74,129,2026-08-12,26/27,Atletico Prova,Olimpia Mockup,3,11,"2,5 mln €",2400000,transfermarkt,2026-12-07 01:00:00
+75,131,2025-08-22,25/26,Virtus Segnaposto,Ardita Ipotesi,5,22,prestito,600000,transfermarkt,2026-12-07 01:00:00
+76,139,2026-08-24,26/27,Virtus Segnaposto,Pro Verifica,5,20,"13,3 mln €",12300000,transfermarkt,2026-12-07 01:00:00
+77,144,2026-08-15,26/27,Virtus Segnaposto,Dimostrativa,5,6,"26,2 mln €",31800000,transfermarkt,2026-12-07 01:00:00
+78,148,2026-08-26,26/27,Virtus Segnaposto,Polisportiva Bozza,5,18,"0,7 mln €",1000000,transfermarkt,2026-12-07 01:00:00
+79,152,2025-01-20,24/25,Dimostrativa,Ardita Ipotesi,6,22,"7,6 mln €",7100000,transfermarkt,2026-12-07 01:00:00
+80,153,2026-08-01,26/27,Dimostrativa,Prova City,6,8,"0,8 mln €",700000,transfermarkt,2026-12-07 01:00:00
+81,155,2027-01-20,26/27,Dimostrativa,Prova City,6,8,prestito,7400000,transfermarkt,2026-12-07 01:00:00
+82,156,2025-08-05,25/26,Dimostrativa,Real Collaudo,6,15,prestito,10700000,transfermarkt,2026-12-07 01:00:00
+83,156,2026-08-05,26/27,Real Collaudo,Dimostrativa,15,6,fine prestito,10700000,transfermarkt,2026-12-07 01:00:00
+84,157,2025-08-20,25/26,Vis Modello,Juniores Esemplare,23,16,"4,3 mln €",4100000,transfermarkt,2026-12-07 01:00:00
+85,158,2025-01-20,24/25,Dimostrativa,Aurora Simulata,6,19,prestito,3600000,transfermarkt,2026-12-07 01:00:00
+86,161,2025-01-20,24/25,Reale Fittizio,Nuova Modellandia,4,10,"1,2 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+87,161,2025-08-20,25/26,Nuova Modellandia,Vis Modello,10,23,prestito,1100000,transfermarkt,2026-12-07 01:00:00
+88,161,2026-08-14,26/27,Vis Modello,Nuova Modellandia,23,10,fine prestito,1100000,transfermarkt,2026-12-07 01:00:00
+89,163,2025-01-20,24/25,Fortitudo Fittile,US Campione,14,2,prestito,1100000,transfermarkt,2026-12-07 01:00:00
+90,163,2025-08-09,25/26,US Campione,Fortitudo Fittile,2,14,fine prestito,1100000,transfermarkt,2026-12-07 01:00:00
+91,165,2027-01-20,26/27,Dimostrativa,Reale Fittizio,6,4,prestito,13500000,transfermarkt,2026-12-07 01:00:00
+92,167,2025-08-13,25/26,Sporting Esempio,Calcio Demo,7,1,prestito,3300000,transfermarkt,2026-12-07 01:00:00
+93,176,2026-08-06,26/27,Polisportiva Bozza,Virtus Segnaposto,18,5,prestito,7700000,transfermarkt,2026-12-07 01:00:00
+94,180,2026-08-02,26/27,Polisportiva Bozza,Dimostrativa,18,6,"1,9 mln €",3100000,transfermarkt,2026-12-07 01:00:00
+95,181,2026-08-27,26/27,Sporting Esempio,Fortitudo Fittile,7,14,svincolato,10500000,transfermarkt,2026-12-07 01:00:00
+96,182,2026-08-18,26/27,Sporting Esempio,Unione Fac-simile,7,24,"0,7 mln €",600000,transfermarkt,2026-12-07 01:00:00
+97,183,2025-01-20,24/25,Sporting Esempio,Fortitudo Fittile,7,14,"1,0 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+98,187,2025-08-10,25/26,Sporting Esempio,Robur Prototipo,7,17,prestito,6900000,transfermarkt,2026-12-07 01:00:00
+99,189,2025-01-20,24/25,Sporting Esempio,Dimostrativa,7,6,prestito,800000,transfermarkt,2026-12-07 01:00:00
+100,189,2026-08-07,26/27,Dimostrativa,Sporting Esempio,6,7,"0,6 mln €",800000,transfermarkt,2026-12-07 01:00:00
+101,191,2025-01-20,24/25,Sporting Esempio,Aurora Simulata,7,19,prestito,1500000,transfermarkt,2026-12-07 01:00:00
+102,193,2026-08-05,26/27,Sporting Esempio,Atletico Prova,7,3,"5,0 mln €",5000000,transfermarkt,2026-12-07 01:00:00
+103,198,2027-01-20,26/27,Robur Prototipo,Unione Fac-simile,17,24,prestito,15300000,transfermarkt,2026-12-07 01:00:00
+104,201,2026-08-21,26/27,Sporting Esempio,Olimpia Mockup,7,11,"2,1 mln €",3000000,transfermarkt,2026-12-07 01:00:00
+105,201,2027-01-20,26/27,Olimpia Mockup,Juniores Esemplare,11,16,prestito,3000000,transfermarkt,2026-12-07 01:00:00
+106,209,2025-08-05,25/26,Sporting Esempio,US Campione,7,2,"1,1 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+107,210,2026-08-26,26/27,Sporting Esempio,Stella Campionaria,7,21,"0,8 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+108,211,2026-01-20,25/26,Prova City,Robur Prototipo,8,17,prestito,5300000,transfermarkt,2026-12-07 01:00:00
+109,211,2026-08-03,26/27,Robur Prototipo,Prova City,17,8,fine prestito,5300000,transfermarkt,2026-12-07 01:00:00
+110,213,2026-08-28,26/27,Prova City,Nuova Modellandia,8,10,svincolato,1800000,transfermarkt,2026-12-07 01:00:00
+111,216,2024-08-26,24/25,Prova City,Audace Fittizia,8,9,svincolato,1700000,transfermarkt,2026-12-07 01:00:00
+112,219,2025-08-21,25/26,Prova City,Pro Verifica,8,20,"4,2 mln €",4000000,transfermarkt,2026-12-07 01:00:00
+113,220,2025-08-04,25/26,Prova City,Aurora Simulata,8,19,prestito,4000000,transfermarkt,2026-12-07 01:00:00
+114,220,2026-08-04,26/27,Aurora Simulata,Juniores Esemplare,19,16,fine prestito,4000000,transfermarkt,2026-12-07 01:00:00
+115,222,2025-08-19,25/26,Prova City,US Campione,8,2,prestito,2900000,transfermarkt,2026-12-07 01:00:00
+116,222,2026-08-17,26/27,US Campione,Prova City,2,8,fine prestito,2900000,transfermarkt,2026-12-07 01:00:00
+117,227,2025-08-04,25/26,Prova City,Reale Fittizio,8,4,"7,4 mln €",9800000,transfermarkt,2026-12-07 01:00:00
+118,227,2026-08-22,26/27,Reale Fittizio,Juniores Esemplare,4,16,"9,3 mln €",9800000,transfermarkt,2026-12-07 01:00:00
+119,228,2025-08-03,25/26,Prova City,Nuova Modellandia,8,10,"9,5 mln €",8200000,transfermarkt,2026-12-07 01:00:00
+120,228,2027-01-20,26/27,Nuova Modellandia,Robur Prototipo,10,17,"6,5 mln €",8200000,transfermarkt,2026-12-07 01:00:00
+121,230,2025-08-06,25/26,Prova City,Polisportiva Bozza,8,18,"4,8 mln €",4700000,transfermarkt,2026-12-07 01:00:00
+122,235,2026-01-20,25/26,Prova City,Aurora Simulata,8,19,"3,1 mln €",3200000,transfermarkt,2026-12-07 01:00:00
+123,237,2025-08-20,25/26,Prova City,Nuova Modellandia,8,10,"2,9 mln €",2900000,transfermarkt,2026-12-07 01:00:00
+124,237,2026-01-20,25/26,Nuova Modellandia,Libertas Campione,10,13,prestito,2900000,transfermarkt,2026-12-07 01:00:00
+125,239,2025-08-02,25/26,Prova City,US Campione,8,2,"2,3 mln €",2700000,transfermarkt,2026-12-07 01:00:00
+126,243,2026-08-01,26/27,Audace Fittizia,Atletico Prova,9,3,"0,4 mln €",700000,transfermarkt,2026-12-07 01:00:00
+127,247,2026-08-20,26/27,Audace Fittizia,Dimostrativa,9,6,"1,6 mln €",2700000,transfermarkt,2026-12-07 01:00:00
+128,250,2026-08-08,26/27,Audace Fittizia,Unione Fac-simile,9,24,prestito,2700000,transfermarkt,2026-12-07 01:00:00
+129,269,2026-08-17,26/27,Audace Fittizia,Sporting Esempio,9,7,"1,1 mln €",900000,transfermarkt,2026-12-07 01:00:00
+130,272,2026-08-27,26/27,Nuova Modellandia,Prova City,10,8,"0,8 mln €",700000,transfermarkt,2026-12-07 01:00:00
+131,273,2026-08-03,26/27,Nuova Modellandia,Ardita Ipotesi,10,22,"0,6 mln €",700000,transfermarkt,2026-12-07 01:00:00
+132,274,2024-08-08,24/25,Nuova Modellandia,Robur Prototipo,10,17,"8,2 mln €",8100000,transfermarkt,2026-12-07 01:00:00
+133,279,2026-08-16,26/27,Nuova Modellandia,Libertas Campione,10,13,prestito,11500000,transfermarkt,2026-12-07 01:00:00
+134,281,2024-08-16,24/25,Nuova Modellandia,Unione Fac-simile,10,24,"1,4 mln €",1300000,transfermarkt,2026-12-07 01:00:00
+135,286,2024-08-21,24/25,Nuova Modellandia,Calcio Demo,10,1,prestito,19700000,transfermarkt,2026-12-07 01:00:00
+136,286,2025-08-14,25/26,Calcio Demo,Nuova Modellandia,1,10,fine prestito,19700000,transfermarkt,2026-12-07 01:00:00
+137,287,2025-08-22,25/26,Nuova Modellandia,Prova City,10,8,"9,8 mln €",11600000,transfermarkt,2026-12-07 01:00:00
+138,287,2026-01-20,25/26,Prova City,Nuova Modellandia,8,10,prestito,11600000,transfermarkt,2026-12-07 01:00:00
+139,287,2026-08-15,26/27,Nuova Modellandia,Prova City,10,8,fine prestito,11600000,transfermarkt,2026-12-07 01:00:00
+140,296,2025-01-20,24/25,Nuova Modellandia,Atletico Prova,10,3,prestito,9700000,transfermarkt,2026-12-07 01:00:00
+141,296,2025-08-28,25/26,Atletico Prova,Nuova Modellandia,3,10,fine prestito,9700000,transfermarkt,2026-12-07 01:00:00
+142,298,2024-08-06,24/25,Nuova Modellandia,Sporting Esempio,10,7,prestito,3400000,transfermarkt,2026-12-07 01:00:00
+143,298,2025-08-04,25/26,Sporting Esempio,Nuova Modellandia,7,10,fine prestito,3400000,transfermarkt,2026-12-07 01:00:00
+144,300,2025-08-20,25/26,Nuova Modellandia,Prova City,10,8,"2,9 mln €",2700000,transfermarkt,2026-12-07 01:00:00
+145,302,2026-08-07,26/27,Olimpia Mockup,Pro Verifica,11,20,"1,4 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+146,304,2024-08-26,24/25,Olimpia Mockup,Pro Verifica,11,20,"0,6 mln €",700000,transfermarkt,2026-12-07 01:00:00
+147,308,2025-01-20,24/25,Olimpia Mockup,Polisportiva Bozza,11,18,prestito,12500000,transfermarkt,2026-12-07 01:00:00
+148,309,2024-08-22,24/25,Olimpia Mockup,Atletico Prova,11,3,prestito,9400000,transfermarkt,2026-12-07 01:00:00
+149,312,2026-08-23,26/27,Olimpia Mockup,Atletico Prova,11,3,"1,1 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+150,315,2026-01-20,25/26,Olimpia Mockup,Virtus Segnaposto,11,5,prestito,13200000,transfermarkt,2026-12-07 01:00:00
+151,316,2027-01-20,26/27,Olimpia Mockup,Stella Campionaria,11,21,"28,8 mln €",24500000,transfermarkt,2026-12-07 01:00:00
+152,321,2024-01-20,23/24,Olimpia Mockup,Ardita Ipotesi,11,22,"1,0 mln €",800000,transfermarkt,2026-12-07 01:00:00
+153,321,2026-08-21,26/27,Ardita Ipotesi,Virtus Segnaposto,22,5,svincolato,800000,transfermarkt,2026-12-07 01:00:00
+154,322,2026-08-05,26/27,Olimpia Mockup,Robur Prototipo,11,17,"2,3 mln €",2600000,transfermarkt,2026-12-07 01:00:00
+155,324,2026-08-25,26/27,Olimpia Mockup,Stella Campionaria,11,21,"20,5 mln €",32700000,transfermarkt,2026-12-07 01:00:00
+156,325,2024-08-13,24/25,Olimpia Mockup,Pro Verifica,11,20,"41,4 mln €",37000000,transfermarkt,2026-12-07 01:00:00
+157,327,2024-08-08,24/25,Olimpia Mockup,Libertas Campione,11,13,"15,6 mln €",19600000,transfermarkt,2026-12-07 01:00:00
+158,328,2024-08-06,24/25,Olimpia Mockup,Real Collaudo,11,15,"1,4 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+159,337,2026-08-15,26/27,Pro Abbozzo,Real Collaudo,12,15,svincolato,5400000,transfermarkt,2026-12-07 01:00:00
+160,349,2026-08-28,26/27,Pro Abbozzo,Unione Fac-simile,12,24,"1,3 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+161,363,2026-08-05,26/27,Libertas Campione,Stella Campionaria,13,21,"1,0 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+162,367,2024-08-21,24/25,Libertas Campione,US Campione,13,2,prestito,7800000,transfermarkt,2026-12-07 01:00:00
+163,367,2025-08-03,25/26,US Campione,Libertas Campione,2,13,fine prestito,7800000,transfermarkt,2026-12-07 01:00:00
+164,370,2024-08-07,24/25,Libertas Campione,Polisportiva Bozza,13,18,"7,8 mln €",6600000,transfermarkt,2026-12-07 01:00:00
+165,374,2025-08-25,25/26,Libertas Campione,Pro Abbozzo,13,12,"13,8 mln €",12100000,transfermarkt,2026-12-07 01:00:00
+166,381,2027-01-20,26/27,Libertas Campione,Dimostrativa,13,6,"0,7 mln €",800000,transfermarkt,2026-12-07 01:00:00
+167,385,2024-08-24,24/25,Libertas Campione,US Campione,13,2,"28,2 mln €",39700000,transfermarkt,2026-12-07 01:00:00
+168,387,2024-08-04,24/25,Libertas Campione,Sporting Esempio,13,7,svincolato,7000000,transfermarkt,2026-12-07 01:00:00
+169,388,2024-08-19,24/25,Libertas Campione,Olimpia Mockup,13,11,"8,7 mln €",8000000,transfermarkt,2026-12-07 01:00:00
+170,389,2024-01-20,23/24,Libertas Campione,Nuova Modellandia,13,10,"7,1 mln €",7100000,transfermarkt,2026-12-07 01:00:00
+171,390,2026-08-13,26/27,Libertas Campione,Juniores Esemplare,13,16,"3,0 mln €",3700000,transfermarkt,2026-12-07 01:00:00
+172,393,2025-08-17,25/26,Fortitudo Fittile,Reale Fittizio,14,4,"1,7 mln €",2000000,transfermarkt,2026-12-07 01:00:00
+173,394,2025-08-21,25/26,Fortitudo Fittile,Vis Modello,14,23,"7,8 mln €",7100000,transfermarkt,2026-12-07 01:00:00
+174,398,2024-08-15,24/25,Fortitudo Fittile,Dimostrativa,14,6,"5,8 mln €",6200000,transfermarkt,2026-12-07 01:00:00
+175,398,2025-08-28,25/26,Dimostrativa,Vis Modello,6,23,"6,7 mln €",6200000,transfermarkt,2026-12-07 01:00:00
+176,399,2025-08-19,25/26,Fortitudo Fittile,Real Collaudo,14,15,"6,4 mln €",6300000,transfermarkt,2026-12-07 01:00:00
+177,401,2024-08-21,24/25,Fortitudo Fittile,Vis Modello,14,23,"1,7 mln €",2600000,transfermarkt,2026-12-07 01:00:00
+178,401,2025-08-09,25/26,Vis Modello,Robur Prototipo,23,17,"1,8 mln €",2600000,transfermarkt,2026-12-07 01:00:00
+179,405,2024-01-20,23/24,Fortitudo Fittile,Prova City,14,8,"10,8 mln €",9400000,transfermarkt,2026-12-07 01:00:00
+180,407,2026-01-20,25/26,Fortitudo Fittile,Libertas Campione,14,13,"10,8 mln €",11700000,transfermarkt,2026-12-07 01:00:00
+181,414,2024-01-20,23/24,Fortitudo Fittile,Audace Fittizia,14,9,prestito,1900000,transfermarkt,2026-12-07 01:00:00
+182,424,2026-08-04,26/27,Real Collaudo,Dimostrativa,15,6,"13,6 mln €",11600000,transfermarkt,2026-12-07 01:00:00
+183,425,2025-08-06,25/26,Real Collaudo,Vis Modello,15,23,"3,9 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+184,425,2026-01-20,25/26,Vis Modello,US Campione,23,2,"3,4 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+185,426,2024-01-20,23/24,Real Collaudo,Unione Fac-simile,15,24,"8,7 mln €",12000000,transfermarkt,2026-12-07 01:00:00
+186,428,2025-08-18,25/26,Real Collaudo,Atletico Prova,15,3,"1,0 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+187,428,2026-08-09,26/27,Atletico Prova,Sporting Esempio,3,7,"1,0 mln €",1500000,transfermarkt,2026-12-07 01:00:00
+188,429,2024-08-22,24/25,Real Collaudo,Calcio Demo,15,1,prestito,700000,transfermarkt,2026-12-07 01:00:00
+189,429,2025-08-25,25/26,Calcio Demo,Real Collaudo,1,15,fine prestito,700000,transfermarkt,2026-12-07 01:00:00
+190,430,2024-01-20,23/24,Real Collaudo,Atletico Prova,15,3,prestito,4000000,transfermarkt,2026-12-07 01:00:00
+191,430,2024-08-19,24/25,Atletico Prova,Real Collaudo,3,15,fine prestito,4000000,transfermarkt,2026-12-07 01:00:00
+192,433,2024-08-09,24/25,Real Collaudo,Virtus Segnaposto,15,5,prestito,1400000,transfermarkt,2026-12-07 01:00:00
+193,433,2025-08-11,25/26,Virtus Segnaposto,Real Collaudo,5,15,fine prestito,1400000,transfermarkt,2026-12-07 01:00:00
+194,438,2025-08-02,25/26,Real Collaudo,Unione Fac-simile,15,24,"14,8 mln €",13100000,transfermarkt,2026-12-07 01:00:00
+195,438,2026-08-12,26/27,Unione Fac-simile,Sporting Esempio,24,7,"8,2 mln €",13100000,transfermarkt,2026-12-07 01:00:00
+196,439,2025-08-24,25/26,Real Collaudo,Reale Fittizio,15,4,prestito,6300000,transfermarkt,2026-12-07 01:00:00
+197,439,2026-08-17,26/27,Reale Fittizio,Real Collaudo,4,15,fine prestito,6300000,transfermarkt,2026-12-07 01:00:00
+198,440,2024-08-01,24/25,Real Collaudo,Vis Modello,15,23,"5,1 mln €",5900000,transfermarkt,2026-12-07 01:00:00
+199,443,2025-08-23,25/26,Real Collaudo,Polisportiva Bozza,15,18,"0,9 mln €",900000,transfermarkt,2026-12-07 01:00:00
+200,446,2026-08-10,26/27,Real Collaudo,Reale Fittizio,15,4,"13,0 mln €",11400000,transfermarkt,2026-12-07 01:00:00
+201,448,2024-08-26,24/25,Real Collaudo,Olimpia Mockup,15,11,"1,1 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+202,448,2026-08-03,26/27,Olimpia Mockup,Calcio Demo,11,1,"0,8 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+203,453,2025-08-15,25/26,Juniores Esemplare,Pro Abbozzo,16,12,svincolato,10800000,transfermarkt,2026-12-07 01:00:00
+204,455,2026-01-20,25/26,Juniores Esemplare,Vis Modello,16,23,"15,6 mln €",13400000,transfermarkt,2026-12-07 01:00:00
+205,456,2025-08-28,25/26,Juniores Esemplare,Prova City,16,8,"16,1 mln €",24100000,transfermarkt,2026-12-07 01:00:00
+206,458,2024-01-20,23/24,Juniores Esemplare,Robur Prototipo,16,17,prestito,7600000,transfermarkt,2026-12-07 01:00:00
+207,458,2025-08-12,25/26,Robur Prototipo,Vis Modello,17,23,"5,0 mln €",7600000,transfermarkt,2026-12-07 01:00:00
+208,458,2026-08-12,26/27,Vis Modello,Fortitudo Fittile,23,14,"5,8 mln €",7600000,transfermarkt,2026-12-07 01:00:00
+209,463,2024-08-26,24/25,Juniores Esemplare,Aurora Simulata,16,19,"2,4 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+210,468,2024-01-20,23/24,Juniores Esemplare,Atletico Prova,16,3,prestito,3300000,transfermarkt,2026-12-07 01:00:00
+211,469,2024-08-16,24/25,Juniores Esemplare,Sporting Esempio,16,7,prestito,3600000,transfermarkt,2026-12-07 01:00:00
+212,469,2026-08-23,26/27,Sporting Esempio,Reale Fittizio,7,4,"3,4 mln €",3600000,transfermarkt,2026-12-07 01:00:00
+213,470,2024-08-24,24/25,Juniores Esemplare,Aurora Simulata,16,19,"1,7 mln €",2100000,transfermarkt,2026-12-07 01:00:00
+214,472,2025-08-22,25/26,Juniores Esemplare,Pro Abbozzo,16,12,"0,8 mln €",800000,transfermarkt,2026-12-07 01:00:00
+215,472,2026-08-11,26/27,Pro Abbozzo,Polisportiva Bozza,12,18,"0,9 mln €",800000,transfermarkt,2026-12-07 01:00:00
+216,478,2024-01-20,23/24,Juniores Esemplare,Real Collaudo,16,15,"3,0 mln €",2600000,transfermarkt,2026-12-07 01:00:00
+217,478,2025-01-20,24/25,Real Collaudo,Libertas Campione,15,13,prestito,2600000,transfermarkt,2026-12-07 01:00:00
+218,482,2026-01-20,25/26,Robur Prototipo,Olimpia Mockup,17,11,prestito,5100000,transfermarkt,2026-12-07 01:00:00
+219,484,2024-08-13,24/25,Robur Prototipo,Reale Fittizio,17,4,"9,6 mln €",8400000,transfermarkt,2026-12-07 01:00:00
+220,485,2026-08-23,26/27,Robur Prototipo,Sporting Esempio,17,7,"8,9 mln €",12400000,transfermarkt,2026-12-07 01:00:00
+221,492,2027-01-20,26/27,Robur Prototipo,Juniores Esemplare,17,16,prestito,4900000,transfermarkt,2026-12-07 01:00:00
+222,493,2024-08-07,24/25,Robur Prototipo,Nuova Modellandia,17,10,"0,9 mln €",800000,transfermarkt,2026-12-07 01:00:00
+223,493,2025-08-08,25/26,Nuova Modellandia,Juniores Esemplare,10,16,"0,8 mln €",800000,transfermarkt,2026-12-07 01:00:00
+224,494,2025-08-12,25/26,Robur Prototipo,Aurora Simulata,17,19,"7,0 mln €",8300000,transfermarkt,2026-12-07 01:00:00
+225,496,2026-08-21,26/27,Robur Prototipo,Olimpia Mockup,17,11,prestito,18500000,transfermarkt,2026-12-07 01:00:00
+226,502,2024-08-18,24/25,Robur Prototipo,Sporting Esempio,17,7,"0,7 mln €",900000,transfermarkt,2026-12-07 01:00:00
+227,509,2025-08-13,25/26,Robur Prototipo,Prova City,17,8,"2,9 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+228,512,2024-08-28,24/25,Polisportiva Bozza,Olimpia Mockup,18,11,prestito,2500000,transfermarkt,2026-12-07 01:00:00
+229,513,2025-01-20,24/25,Polisportiva Bozza,Atletico Prova,18,3,"1,6 mln €",1800000,transfermarkt,2026-12-07 01:00:00
+230,515,2024-08-27,24/25,Polisportiva Bozza,Libertas Campione,18,13,prestito,20900000,transfermarkt,2026-12-07 01:00:00
+231,515,2025-08-03,25/26,Libertas Campione,Polisportiva Bozza,13,18,fine prestito,20900000,transfermarkt,2026-12-07 01:00:00
+232,516,2024-08-02,24/25,Polisportiva Bozza,Reale Fittizio,18,4,"9,4 mln €",13200000,transfermarkt,2026-12-07 01:00:00
+233,518,2024-08-05,24/25,Polisportiva Bozza,Aurora Simulata,18,19,svincolato,11300000,transfermarkt,2026-12-07 01:00:00
+234,518,2025-01-20,24/25,Aurora Simulata,Reale Fittizio,19,4,"8,9 mln €",11300000,transfermarkt,2026-12-07 01:00:00
+235,519,2025-08-06,25/26,Polisportiva Bozza,Reale Fittizio,18,4,svincolato,3600000,transfermarkt,2026-12-07 01:00:00
+236,528,2024-08-01,24/25,Polisportiva Bozza,Pro Verifica,18,20,"11,7 mln €",13300000,transfermarkt,2026-12-07 01:00:00
+237,530,2024-01-20,23/24,Polisportiva Bozza,Stella Campionaria,18,21,"1,7 mln €",1800000,transfermarkt,2026-12-07 01:00:00
+238,531,2025-08-28,25/26,Polisportiva Bozza,Prova City,18,8,"1,5 mln €",1400000,transfermarkt,2026-12-07 01:00:00
+239,538,2024-08-18,24/25,Polisportiva Bozza,Dimostrativa,18,6,"1,4 mln €",1200000,transfermarkt,2026-12-07 01:00:00
+240,539,2024-08-08,24/25,Polisportiva Bozza,Dimostrativa,18,6,"1,3 mln €",1700000,transfermarkt,2026-12-07 01:00:00
+241,539,2026-08-11,26/27,Dimostrativa,Virtus Segnaposto,6,5,prestito,1700000,transfermarkt,2026-12-07 01:00:00
+242,540,2026-08-12,26/27,Polisportiva Bozza,Sporting Esempio,18,7,"2,0 mln €",3300000,transfermarkt,2026-12-07 01:00:00
+243,541,2026-08-17,26/27,Aurora Simulata,Calcio Demo,19,1,"6,9 mln €",5800000,transfermarkt,2026-12-07 01:00:00
+244,541,2027-01-20,26/27,Calcio Demo,Virtus Segnaposto,1,5,prestito,5800000,transfermarkt,2026-12-07 01:00:00
+245,543,2025-08-28,25/26,Aurora Simulata,Calcio Demo,19,1,"0,8 mln €",900000,transfermarkt,2026-12-07 01:00:00
+246,545,2024-08-02,24/25,Aurora Simulata,Polisportiva Bozza,19,18,"1,7 mln €",2000000,transfermarkt,2026-12-07 01:00:00
+247,547,2025-08-24,25/26,Aurora Simulata,Juniores Esemplare,19,16,prestito,11100000,transfermarkt,2026-12-07 01:00:00
+248,549,2025-08-21,25/26,Aurora Simulata,US Campione,19,2,"3,3 mln €",5000000,transfermarkt,2026-12-07 01:00:00
+249,549,2026-01-20,25/26,US Campione,Libertas Campione,2,13,prestito,5000000,transfermarkt,2026-12-07 01:00:00
+250,554,2027-01-20,26/27,Aurora Simulata,Pro Verifica,19,20,prestito,5500000,transfermarkt,2026-12-07 01:00:00
+251,555,2025-01-20,24/25,Aurora Simulata,Unione Fac-simile,19,24,prestito,27300000,transfermarkt,2026-12-07 01:00:00
+252,555,2025-08-10,25/26,Unione Fac-simile,Aurora Simulata,24,19,fine prestito,27300000,transfermarkt,2026-12-07 01:00:00
+253,557,2024-08-26,24/25,Aurora Simulata,Unione Fac-simile,19,24,"14,0 mln €",15700000,transfermarkt,2026-12-07 01:00:00
+254,559,2025-08-15,25/26,Aurora Simulata,Robur Prototipo,19,17,"5,0 mln €",5000000,transfermarkt,2026-12-07 01:00:00
+255,563,2025-08-07,25/26,Aurora Simulata,Juniores Esemplare,19,16,"0,7 mln €",700000,transfermarkt,2026-12-07 01:00:00
+256,563,2026-08-01,26/27,Juniores Esemplare,Ardita Ipotesi,16,22,prestito,700000,transfermarkt,2026-12-07 01:00:00
+257,564,2024-01-20,23/24,Aurora Simulata,Olimpia Mockup,19,11,prestito,31800000,transfermarkt,2026-12-07 01:00:00
+258,564,2024-08-24,24/25,Olimpia Mockup,Aurora Simulata,11,19,fine prestito,31800000,transfermarkt,2026-12-07 01:00:00
+259,565,2024-08-16,24/25,Aurora Simulata,Virtus Segnaposto,19,5,"9,1 mln €",7800000,transfermarkt,2026-12-07 01:00:00
+260,565,2026-08-08,26/27,Virtus Segnaposto,Atletico Prova,5,3,"6,6 mln €",7800000,transfermarkt,2026-12-07 01:00:00
+261,569,2025-08-27,25/26,Aurora Simulata,Juniores Esemplare,19,16,"0,6 mln €",500000,transfermarkt,2026-12-07 01:00:00
+262,569,2026-01-20,25/26,Juniores Esemplare,Vis Modello,16,23,"0,5 mln €",500000,transfermarkt,2026-12-07 01:00:00
+263,570,2025-08-19,25/26,Aurora Simulata,Prova City,19,8,svincolato,1800000,transfermarkt,2026-12-07 01:00:00
+264,572,2026-01-20,25/26,Pro Verifica,US Campione,20,2,prestito,11300000,transfermarkt,2026-12-07 01:00:00
+265,573,2026-08-23,26/27,Pro Verifica,Olimpia Mockup,20,11,"1,1 mln €",1700000,transfermarkt,2026-12-07 01:00:00
+266,577,2024-08-10,24/25,Pro Verifica,Calcio Demo,20,1,prestito,5600000,transfermarkt,2026-12-07 01:00:00
+267,578,2025-08-01,25/26,Pro Verifica,Prova City,20,8,prestito,18300000,transfermarkt,2026-12-07 01:00:00
+268,582,2024-08-18,24/25,Pro Verifica,Olimpia Mockup,20,11,"1,3 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+269,583,2025-08-05,25/26,Pro Verifica,Fortitudo Fittile,20,14,"0,4 mln €",600000,transfermarkt,2026-12-07 01:00:00
+270,587,2024-08-09,24/25,Pro Verifica,Polisportiva Bozza,20,18,"7,0 mln €",6900000,transfermarkt,2026-12-07 01:00:00
+271,587,2025-08-20,25/26,Polisportiva Bozza,Real Collaudo,18,15,"5,4 mln €",6900000,transfermarkt,2026-12-07 01:00:00
+272,591,2026-08-11,26/27,Pro Verifica,Virtus Segnaposto,20,5,"0,9 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+273,596,2025-01-20,24/25,Pro Verifica,Unione Fac-simile,20,24,prestito,6400000,transfermarkt,2026-12-07 01:00:00
+274,597,2024-08-13,24/25,Pro Verifica,Olimpia Mockup,20,11,"10,2 mln €",9900000,transfermarkt,2026-12-07 01:00:00
+275,599,2024-08-25,24/25,Pro Verifica,Dimostrativa,20,6,"1,9 mln €",2300000,transfermarkt,2026-12-07 01:00:00
+276,602,2025-08-26,25/26,Stella Campionaria,Libertas Campione,21,13,svincolato,2000000,transfermarkt,2026-12-07 01:00:00
+277,604,2025-08-10,25/26,Stella Campionaria,Fortitudo Fittile,21,14,"17,0 mln €",16500000,transfermarkt,2026-12-07 01:00:00
+278,605,2025-08-17,25/26,Stella Campionaria,Nuova Modellandia,21,10,prestito,15200000,transfermarkt,2026-12-07 01:00:00
+279,605,2026-08-21,26/27,Nuova Modellandia,Stella Campionaria,10,21,fine prestito,15200000,transfermarkt,2026-12-07 01:00:00
+280,613,2024-01-20,23/24,Stella Campionaria,Polisportiva Bozza,21,18,prestito,1200000,transfermarkt,2026-12-07 01:00:00
+281,613,2026-08-05,26/27,Polisportiva Bozza,Stella Campionaria,18,21,"1,1 mln €",1200000,transfermarkt,2026-12-07 01:00:00
+282,615,2024-08-26,24/25,Stella Campionaria,US Campione,21,2,prestito,17800000,transfermarkt,2026-12-07 01:00:00
+283,615,2026-08-10,26/27,US Campione,Virtus Segnaposto,2,5,"20,6 mln €",17800000,transfermarkt,2026-12-07 01:00:00
+284,622,2024-08-14,24/25,Stella Campionaria,Aurora Simulata,21,19,prestito,4600000,transfermarkt,2026-12-07 01:00:00
+285,624,2025-08-25,25/26,Stella Campionaria,Olimpia Mockup,21,11,"28,5 mln €",25200000,transfermarkt,2026-12-07 01:00:00
+286,626,2024-08-17,24/25,Stella Campionaria,Unione Fac-simile,21,24,"3,4 mln €",5200000,transfermarkt,2026-12-07 01:00:00
+287,629,2024-08-13,24/25,Stella Campionaria,Aurora Simulata,21,19,"9,5 mln €",9300000,transfermarkt,2026-12-07 01:00:00
+288,630,2024-01-20,23/24,Stella Campionaria,Prova City,21,8,prestito,8900000,transfermarkt,2026-12-07 01:00:00
+289,632,2026-01-20,25/26,Ardita Ipotesi,Reale Fittizio,22,4,prestito,1100000,transfermarkt,2026-12-07 01:00:00
+290,635,2024-01-20,23/24,Ardita Ipotesi,Atletico Prova,22,3,prestito,1000000,transfermarkt,2026-12-07 01:00:00
+291,637,2025-08-10,25/26,Ardita Ipotesi,Virtus Segnaposto,22,5,"5,7 mln €",5900000,transfermarkt,2026-12-07 01:00:00
+292,638,2024-01-20,23/24,Ardita Ipotesi,Calcio Demo,22,1,prestito,600000,transfermarkt,2026-12-07 01:00:00
+293,638,2024-08-11,24/25,Calcio Demo,Ardita Ipotesi,1,22,fine prestito,600000,transfermarkt,2026-12-07 01:00:00
+294,643,2025-01-20,24/25,Ardita Ipotesi,Reale Fittizio,22,4,"6,0 mln €",5100000,transfermarkt,2026-12-07 01:00:00
+295,644,2024-08-21,24/25,Ardita Ipotesi,Vis Modello,22,23,prestito,47300000,transfermarkt,2026-12-07 01:00:00
+296,646,2025-08-06,25/26,Ardita Ipotesi,Juniores Esemplare,22,16,prestito,13900000,transfermarkt,2026-12-07 01:00:00
+297,646,2026-08-10,26/27,Juniores Esemplare,Ardita Ipotesi,16,22,fine prestito,13900000,transfermarkt,2026-12-07 01:00:00
+298,653,2026-08-02,26/27,Ardita Ipotesi,Real Collaudo,22,15,"0,7 mln €",1100000,transfermarkt,2026-12-07 01:00:00
+299,653,2027-01-20,26/27,Real Collaudo,Dimostrativa,15,6,prestito,1100000,transfermarkt,2026-12-07 01:00:00
+300,657,2024-08-20,24/25,Ardita Ipotesi,Reale Fittizio,22,4,prestito,7400000,transfermarkt,2026-12-07 01:00:00
+301,657,2026-01-20,25/26,Reale Fittizio,Prova City,4,8,"8,3 mln €",7400000,transfermarkt,2026-12-07 01:00:00
+302,658,2025-01-20,24/25,Ardita Ipotesi,Real Collaudo,22,15,prestito,11300000,transfermarkt,2026-12-07 01:00:00
+303,660,2026-01-20,25/26,Ardita Ipotesi,Olimpia Mockup,22,11,"2,9 mln €",3100000,transfermarkt,2026-12-07 01:00:00
+304,664,2025-08-17,25/26,Vis Modello,Real Collaudo,23,15,"5,8 mln €",6900000,transfermarkt,2026-12-07 01:00:00
+305,665,2025-08-26,25/26,Vis Modello,Fortitudo Fittile,23,14,prestito,15400000,transfermarkt,2026-12-07 01:00:00
+306,667,2026-08-24,26/27,Vis Modello,Dimostrativa,23,6,"4,4 mln €",4600000,transfermarkt,2026-12-07 01:00:00
+307,669,2024-08-11,24/25,Vis Modello,Dimostrativa,23,6,prestito,1000000,transfermarkt,2026-12-07 01:00:00
+308,672,2025-08-11,25/26,Vis Modello,Nuova Modellandia,23,10,"1,1 mln €",1300000,transfermarkt,2026-12-07 01:00:00
+309,672,2026-08-27,26/27,Nuova Modellandia,Libertas Campione,10,13,"1,3 mln €",1300000,transfermarkt,2026-12-07 01:00:00
+310,673,2024-08-10,24/25,Vis Modello,Fortitudo Fittile,23,14,"1,4 mln €",1400000,transfermarkt,2026-12-07 01:00:00
+311,674,2026-01-20,25/26,Vis Modello,Real Collaudo,23,15,"4,1 mln €",6200000,transfermarkt,2026-12-07 01:00:00
+312,677,2024-08-25,24/25,Vis Modello,Real Collaudo,23,15,prestito,21800000,transfermarkt,2026-12-07 01:00:00
+313,677,2025-08-23,25/26,Real Collaudo,Vis Modello,15,23,fine prestito,21800000,transfermarkt,2026-12-07 01:00:00
+314,678,2024-08-22,24/25,Vis Modello,Ardita Ipotesi,23,22,"20,0 mln €",22200000,transfermarkt,2026-12-07 01:00:00
+315,680,2025-01-20,24/25,Vis Modello,Pro Verifica,23,20,"9,0 mln €",9000000,transfermarkt,2026-12-07 01:00:00
+316,683,2026-08-25,26/27,Vis Modello,Stella Campionaria,23,21,prestito,700000,transfermarkt,2026-12-07 01:00:00
+317,684,2025-08-09,25/26,Vis Modello,Pro Abbozzo,23,12,"8,8 mln €",7500000,transfermarkt,2026-12-07 01:00:00
+318,690,2026-01-20,25/26,Vis Modello,Atletico Prova,23,3,"0,6 mln €",800000,transfermarkt,2026-12-07 01:00:00
+319,690,2026-08-26,26/27,Atletico Prova,Libertas Campione,3,13,"0,5 mln €",800000,transfermarkt,2026-12-07 01:00:00
+320,692,2026-08-17,26/27,Unione Fac-simile,Sporting Esempio,24,7,"1,8 mln €",2700000,transfermarkt,2026-12-07 01:00:00
+321,694,2025-08-08,25/26,Unione Fac-simile,Ardita Ipotesi,24,22,svincolato,8000000,transfermarkt,2026-12-07 01:00:00
+322,697,2025-08-18,25/26,Unione Fac-simile,Polisportiva Bozza,24,18,"14,7 mln €",16700000,transfermarkt,2026-12-07 01:00:00
+323,699,2024-01-20,23/24,Unione Fac-simile,Libertas Campione,24,13,"3,3 mln €",3600000,transfermarkt,2026-12-07 01:00:00
+324,702,2024-08-02,24/25,Unione Fac-simile,Nuova Modellandia,24,10,"3,3 mln €",5100000,transfermarkt,2026-12-07 01:00:00
+325,703,2024-08-03,24/25,Unione Fac-simile,Atletico Prova,24,3,"1,5 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+326,704,2025-08-23,25/26,Unione Fac-simile,Real Collaudo,24,15,"18,8 mln €",15800000,transfermarkt,2026-12-07 01:00:00
+327,708,2024-01-20,23/24,Unione Fac-simile,Nuova Modellandia,24,10,prestito,2100000,transfermarkt,2026-12-07 01:00:00
+328,713,2024-08-19,24/25,Unione Fac-simile,Aurora Simulata,24,19,"1,2 mln €",1900000,transfermarkt,2026-12-07 01:00:00
+329,714,2024-01-20,23/24,Unione Fac-simile,Reale Fittizio,24,4,prestito,29100000,transfermarkt,2026-12-07 01:00:00
+330,714,2024-08-06,24/25,Reale Fittizio,Unione Fac-simile,4,24,fine prestito,29100000,transfermarkt,2026-12-07 01:00:00
+331,715,2025-08-25,25/26,Unione Fac-simile,Atletico Prova,24,3,"19,0 mln €",17300000,transfermarkt,2026-12-07 01:00:00
+332,716,2024-01-20,23/24,Unione Fac-simile,Stella Campionaria,24,21,prestito,5500000,transfermarkt,2026-12-07 01:00:00
+333,716,2024-08-26,24/25,Stella Campionaria,Unione Fac-simile,21,24,fine prestito,5500000,transfermarkt,2026-12-07 01:00:00
+334,717,2024-08-01,24/25,Unione Fac-simile,Virtus Segnaposto,24,5,"6,7 mln €",10400000,transfermarkt,2026-12-07 01:00:00
+335,721,2026-08-06,26/27,Calcio Demo,Aurora Simulata,1,19,"0,7 mln €",1000000,transfermarkt,2026-12-07 01:00:00
+336,726,2026-08-18,26/27,Calcio Demo,Olimpia Mockup,1,11,prestito,6500000,transfermarkt,2026-12-07 01:00:00
+337,729,2025-08-10,25/26,Libertas Campione,Real Collaudo,13,15,"9,2 mln €",8600000,transfermarkt,2026-12-07 01:00:00
+338,733,2025-08-10,25/26,Reale Fittizio,Prova City,4,8,prestito,4700000,transfermarkt,2026-12-07 01:00:00
+339,733,2026-08-11,26/27,Prova City,Reale Fittizio,8,4,fine prestito,4700000,transfermarkt,2026-12-07 01:00:00
+340,740,2026-08-27,26/27,Sporting Esempio,Unione Fac-simile,7,24,"5,5 mln €",8400000,transfermarkt,2026-12-07 01:00:00
+341,745,2026-08-11,26/27,Audace Fittizia,Aurora Simulata,9,19,"4,7 mln €",5900000,transfermarkt,2026-12-07 01:00:00
+342,746,2025-08-22,25/26,Audace Fittizia,Nuova Modellandia,9,10,"3,3 mln €",3800000,transfermarkt,2026-12-07 01:00:00
+343,746,2027-01-20,26/27,Nuova Modellandia,Stella Campionaria,10,21,prestito,3800000,transfermarkt,2026-12-07 01:00:00
+344,751,2025-01-20,24/25,Olimpia Mockup,Pro Verifica,11,20,"0,6 mln €",900000,transfermarkt,2026-12-07 01:00:00
+345,758,2025-01-20,24/25,Fortitudo Fittile,Dimostrativa,14,6,prestito,1600000,transfermarkt,2026-12-07 01:00:00
+346,759,2027-01-20,26/27,Real Collaudo,Fortitudo Fittile,15,14,"2,2 mln €",2900000,transfermarkt,2026-12-07 01:00:00
+347,764,2026-08-16,26/27,Ardita Ipotesi,Juniores Esemplare,22,16,"6,1 mln €",6700000,transfermarkt,2026-12-07 01:00:00
+348,766,2026-08-21,26/27,Juniores Esemplare,Reale Fittizio,16,4,"2,2 mln €",2900000,transfermarkt,2026-12-07 01:00:00
+349,768,2026-08-24,26/27,Juniores Esemplare,Libertas Campione,16,13,prestito,21000000,transfermarkt,2026-12-07 01:00:00
+350,768,2027-01-20,26/27,Libertas Campione,Calcio Demo,13,1,prestito,21000000,transfermarkt,2026-12-07 01:00:00
+351,771,2026-01-20,25/26,Robur Prototipo,Nuova Modellandia,17,10,prestito,1000000,transfermarkt,2026-12-07 01:00:00
+352,773,2025-08-18,25/26,Robur Prototipo,US Campione,17,2,"3,2 mln €",2800000,transfermarkt,2026-12-07 01:00:00
+353,774,2025-08-25,25/26,Polisportiva Bozza,Pro Abbozzo,18,12,"0,9 mln €",900000,transfermarkt,2026-12-07 01:00:00
+354,775,2025-08-26,25/26,Polisportiva Bozza,Unione Fac-simile,18,24,"5,9 mln €",7200000,transfermarkt,2026-12-07 01:00:00
+355,780,2025-08-21,25/26,Ardita Ipotesi,Unione Fac-simile,22,24,"2,5 mln €",3100000,transfermarkt,2026-12-07 01:00:00
+356,791,2026-01-20,25/26,Reale Fittizio,Vis Modello,4,23,"0,8 mln €",700000,transfermarkt,2026-12-07 01:00:00
+357,795,2026-08-12,26/27,Virtus Segnaposto,Stella Campionaria,5,21,svincolato,7000000,transfermarkt,2026-12-07 01:00:00
+358,802,2026-08-04,26/27,Prova City,Dimostrativa,8,6,"0,7 mln €",900000,transfermarkt,2026-12-07 01:00:00
+359,808,2026-01-20,25/26,Pro Verifica,Atletico Prova,20,3,prestito,3600000,transfermarkt,2026-12-07 01:00:00
+360,808,2026-08-01,26/27,Atletico Prova,Pro Verifica,3,20,fine prestito,3600000,transfermarkt,2026-12-07 01:00:00
+361,814,2026-08-04,26/27,Fortitudo Fittile,Real Collaudo,14,15,svincolato,4500000,transfermarkt,2026-12-07 01:00:00
+362,817,2026-08-04,26/27,Robur Prototipo,Atletico Prova,17,3,"3,7 mln €",6000000,transfermarkt,2026-12-07 01:00:00
+363,818,2026-08-18,26/27,Polisportiva Bozza,Reale Fittizio,18,4,"1,9 mln €",1600000,transfermarkt,2026-12-07 01:00:00
+364,839,2026-01-20,25/26,Calcio Demo,Unione Fac-simile,1,24,"3,2 mln €",3100000,transfermarkt,2026-12-07 01:00:00
+365,842,2026-01-20,25/26,Olimpia Mockup,Virtus Segnaposto,11,5,"12,8 mln €",18600000,transfermarkt,2026-12-07 01:00:00
+366,842,2026-08-09,26/27,Virtus Segnaposto,Ardita Ipotesi,5,22,"20,9 mln €",18600000,transfermarkt,2026-12-07 01:00:00
+367,855,2027-01-20,26/27,Atletico Prova,Calcio Demo,3,1,"3,5 mln €",3300000,transfermarkt,2026-12-07 01:00:00
+368,863,2027-01-20,26/27,Dimostrativa,Robur Prototipo,6,17,prestito,7600000,transfermarkt,2026-12-07 01:00:00
+369,889,2027-01-20,26/27,Aurora Simulata,Fortitudo Fittile,19,14,"9,6 mln €",8900000,transfermarkt,2026-12-07 01:00:00
+370,914,2027-01-20,26/27,Real Collaudo,Calcio Demo,15,1,"4,2 mln €",7000000,transfermarkt,2026-12-07 01:00:00
+371,932,2027-01-20,26/27,Fortitudo Fittile,Aurora Simulata,14,19,"6,2 mln €",5900000,transfermarkt,2026-12-07 01:00:00
